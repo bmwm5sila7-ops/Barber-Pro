@@ -1,0 +1,6 @@
+{
+  "name": "Barber Pro",
+  "description": "Toshkentdagi premium erkaklar sartaroshxonasi: zamonaviy soch turmaklari, soqol parvarishi va onlayn uchrashuv belgilash tizimi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
